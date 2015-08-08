@@ -1,4 +1,4 @@
-# AddressSanitizer for Linux kernel
+# KernelAddressSanitizer
 
 ## Overview
 
