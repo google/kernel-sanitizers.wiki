@@ -1,4 +1,4 @@
-# KernelAddressSanitizer
+# KernelAddressSanitizer (KASan)
 
 ## Overview
 
