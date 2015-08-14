@@ -172,3 +172,4 @@ https://lkml.org/lkml/2014/6/18/318
 
   * [Look here](https://www.google.com/?gws_rd=ssl#q=site%3Alkml.org+%22Memory+state+around+the+buggy+address%22+%22Sasha+Levin%22)
   * [drm/i915: Fix command parser table validator](http://cgit.freedesktop.org/drm-intel/commit/?id=8453580cb8834dedffda86bcb64f13befc90eb03)
+  * [iwlwifi: out-of-bounds access in iwl_init_sband_channels](https://lkml.org/lkml/2015/8/14/114)
