@@ -26,3 +26,4 @@ Description  | Links | Status
 ------------ | ----- | ------
 drm/i915: Fix command parser table validator | [cgit.freedesktop.org](http://cgit.freedesktop.org/drm-intel/commit/?id=8453580cb8834dedffda86bcb64f13befc90eb03) | Fixed
 iwlwifi: out-of-bounds access in iwl_init_sband_channel | [lkml.org](https://lkml.org/lkml/2015/8/14/114) | Fixed
+out of bounds on stack in do_raw_spin_unlock | [lkml.org](https://lkml.org/lkml/2015/2/4/761) [article.gmane.org](http://article.gmane.org/gmane.linux.kernel/1883900) | Fixed
