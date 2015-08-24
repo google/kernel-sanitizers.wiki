@@ -20,7 +20,7 @@ Racy use-after-free in list_del_event | [lkml.org](https://lkml.org/lkml/2014/6/
 
 ### Bugs found by external users
 
-  * [Look here](https://www.google.com/?gws_rd=ssl#q=site%3Alkml.org+%22Memory+state+around+the+buggy+address%22)
+  * Look [here](https://www.google.com/?gws_rd=ssl#q=site%3Alkml.org+%22Memory+state+around+the+buggy+address%22+%22Sasha+Levin%22) and [here](https://www.google.com/?gws_rd=ssl#q=site%3Alkml.org+%22Memory+state+around+the+buggy+address%22)
 
 Description  | Links | Status
 ------------ | ----- | ------
