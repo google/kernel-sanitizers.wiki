@@ -9,7 +9,7 @@ Use-after-free in ext4_mb_new_blocks |  [permalink.gmane.org](http://permalink.g
 Race (use-after-free) in ip4_datagram_release_cb | [spinics.net](http://www.spinics.net/lists/netdev/msg285419.html) [kernel.org](http://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/commit/?id=9709674e68646cee5a24e3000b3558d25412203a) | Fixed
 Use-after-free in __put_anon_vma | [lkml.org](https://lkml.org/lkml/2014/6/6/186) | Confirmed
 Out-of-bounds read in __d_lookup_rcu (fs/dcache.c) | [code.google.com](https://code.google.com/p/address-sanitizer/wiki/AddressSanitizerForKernelReports) [lkml.org](http://lkml.org/lkml/2013/10/3/493) | Confirmed
-Out-of-bounds in get_wchan (arch/x86/kernel/process_64.c) | [lkml.org](http://lkml.org/lkml/2013/9/3/286) | Confirmed
+Out-of-bounds in get_wchan (arch/x86/kernel/process_64.c) | [lkml.org](http://lkml.org/lkml/2013/9/3/286) [spinics.net](http://www.spinics.net/lists/kernel/msg1596173.html) | Confirmed
 Stack-out-of-bounds in idr_for_each | [lkml.org](https://lkml.org/lkml/2014/6/23/516) | Confirmed
 Out-of-bounds memory write in fs/ecryptfs/crypto.c | [lkml.org](https://lkml.org/lkml/2014/11/21/230) | Confirmed
 Use-after-free in drivers/net/ethernet/intel/e1000 | [permalink.gmane.org](http://permalink.gmane.org/gmane.linux.drivers.e1000.devel/12441) | Not confirmed
