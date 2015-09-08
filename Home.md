@@ -1,14 +1,14 @@
-# KernelAddressSanitizer (KASan)
+# KernelAddressSanitizer (KASAN)
 
 ## Overview
 
-KernelAddressSanitizer (KASan) is a dynamic memory error detector. It provides
+KernelAddressSanitizer (KASAN) is a dynamic memory error detector. It provides
 a fast and comprehensive solution for finding use-after-free and out-of-bounds
 bugs in Linux kernel.
 
-Currently KASan supports x86_64 architecture and SLUB allocator.
+Currently KASAN supports x86_64 architecture and SLUB allocator.
 
-AddressSanitizer for Linux kernel:
+KernelAddressSanitizer:
  * Is based on compiler instrumentation (fast)
  * Detects OOB for both writes and reads
  * Provides strong UAF detection (based on delayed memory reuse)
@@ -27,7 +27,7 @@ More extensive documentation: https://github.com/google/kasan/blob/kasan/Documen
 
 ## Reports
 
-To simplify reading the reports you can use our [symbolizer script](https://code.google.com/p/address-sanitizer/source/browse/trunk/tools/kasan_symbolize.py):
+To simplify reading the reports you can use our [symbolizer script](https://github.com/google/sanitizers/blob/master/address-sanitizer/tools/kasan_symbolize.py):
 ```
 $ cat report
 ...
