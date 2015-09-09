@@ -18,10 +18,6 @@ Use-after-free in SyS_remap_file_pages | [lkml.org](https://lkml.org/lkml/2013/9
 Use-after-free in ata_qc_issue (drivers/ata/libata-core.c) | [spinics.net](http://www.spinics.net/lists/linux-ide/msg46213.html) | Not confirmed
 Racy use-after-free in list_del_event | [lkml.org](https://lkml.org/lkml/2014/6/18/318) | Not confirmed
 
-### Bugs found by external users
-
-  * Look [here](https://www.google.com/?gws_rd=ssl#q=site%3Alkml.org+%22Memory+state+around+the+buggy+address%22+%22Sasha+Levin%22) and [here](https://www.google.com/?gws_rd=ssl#q=site%3Alkml.org+%22Memory+state+around+the+buggy+address%22)
-
 Description  | Links | Status
 ------------ | ----- | ------
 drm/i915: Fix command parser table validator | [cgit.freedesktop.org](http://cgit.freedesktop.org/drm-intel/commit/?id=8453580cb8834dedffda86bcb64f13befc90eb03) | Fixed
@@ -38,3 +34,8 @@ null-ptr-deref in mincore_page/shmem_mapping | [lkml.org](https://lkml.org/lkml/
 out of bounds in gic_raise_softirq/gic_compute_target_list | [infradead.org](http://lists.infradead.org/pipermail/linux-arm-kernel/2015-March/328588.html) | Fixed
 out of bounds in trace_event_enum_update | [lkml.org](https://lkml.org/lkml/2015/4/17/717) | Fixed
 use-after-free in mlxsw_sx_port_xmit | [ozlabs.org](https://patchwork.ozlabs.org/patch/504719/) | Fixed
+use after free in page_cache_async_readahead | [lkml.org](http://article.gmane.org/gmane.linux.kernel/2030866) [spinics.net](http://www.spinics.net/lists/linux-mm/msg94012.html) | Fixed
+
+### More bugs found by external users
+
+  * Look [here](https://www.google.com/?gws_rd=ssl#q=site%3Alkml.org+%22Memory+state+around+the+buggy+address%22+%22Sasha+Levin%22) and [here](https://www.google.com/?gws_rd=ssl#q=site%3Alkml.org+%22Memory+state+around+the+buggy+address%22)
