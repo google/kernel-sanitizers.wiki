@@ -34,3 +34,7 @@ out of bounds access in hash_net4_add_cidr | [spinics.net](http://www.spinics.ne
 null-ptr-deref in __rds_conn_create| [lkml.org](https://lkml.org/lkml/2015/9/8/455) | Fixed
 out of bounds on stack in iov_iter_advance | [lkml.org](https://lkml.org/lkml/2015/8/12/598) | Confirmed
 use after free in dio_bio_complet | [redhat.com](https://www.redhat.com/archives/dm-devel/2015-August/msg00070.html) | Fixed
+null-ptr-deref in mincore_page/shmem_mapping | [lkml.org](https://lkml.org/lkml/2015/2/23/105) | Fixed
+out of bounds in gic_raise_softirq/gic_compute_target_list | [infradead.org](http://lists.infradead.org/pipermail/linux-arm-kernel/2015-March/328588.html) | Fixed
+out of bounds in trace_event_enum_update | [lkml.org](https://lkml.org/lkml/2015/4/17/717) | Fixed
+use-after-free in mlxsw_sx_port_xmit | [ozlabs.org](https://patchwork.ozlabs.org/patch/504719/) | Fixed
