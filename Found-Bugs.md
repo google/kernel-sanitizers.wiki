@@ -32,3 +32,4 @@ mm: compaction: buffer overflow in isolate_migratepages_range | [lkml.org](https
 out of bounds access in i915_cmd_parser_init_ring | [lkml.org](https://lkml.org/lkml/2015/8/13/814) | Fixed
 out of bounds access in hash_net4_add_cidr | [spinics.net](http://www.spinics.net/lists/netfilter-devel/msg37751.html) [spinics.net](http://www.spinics.net/lists/netdev/msg342000.html) | Fixed
 null-ptr-deref in __rds_conn_create| [lkml.org](https://lkml.org/lkml/2015/9/8/455) | Fixed
+out of bounds on stack in iov_iter_advance | [lkml.org](https://lkml.org/lkml/2015/8/12/598) | Confirmed
