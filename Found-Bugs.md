@@ -36,6 +36,7 @@ out of bounds in trace_event_enum_update | [lkml.org](https://lkml.org/lkml/2015
 use-after-free in mlxsw_sx_port_xmit | [ozlabs.org](https://patchwork.ozlabs.org/patch/504719/) | Fixed
 use after free in page_cache_async_readahead | [lkml.org](http://article.gmane.org/gmane.linux.kernel/2030866) [spinics.net](http://www.spinics.net/lists/linux-mm/msg94012.html) | Fixed
 Use-after-free in kobject_put (scsi_host_dev_release) | [lkml.org](https://lkml.org/lkml/2015/9/11/228) | TODO
+Out-of-bounds in crc16 (ext4_group_desc_csum) | TODO | TODO
 
 ### More bugs found by external users
 
