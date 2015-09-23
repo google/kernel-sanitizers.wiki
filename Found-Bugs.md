@@ -38,6 +38,8 @@ use after free in page_cache_async_readahead | [lkml.org](http://article.gmane.o
 Use-after-free in kobject_put (scsi_host_dev_release) | [lkml.org](https://lkml.org/lkml/2015/9/11/228) | No response
 Out-of-bounds in crc16 (ext4_group_desc_csum) | [lkml.org](https://lkml.org/lkml/2015/9/11/334) | No response
 User-memory-access in ext4_orphan_del | TODO | TODO
+out of bounds on stack in csum_partial_copy_fromiovecend | [spinics.net](http://www.spinics.net/lists/netdev/msg343998.html) | Not confirmed
+NULL ptr deref in handle_mm_fault | [spinics.net](http://www.spinics.net/lists/linux-mm/msg94663.html) | Not confirmed
 
 ### More bugs found by external users
 
