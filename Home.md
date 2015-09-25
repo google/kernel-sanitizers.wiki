@@ -75,3 +75,10 @@ at least 'slub_debug=U' in the boot cmdline.
 ## Trophies
 
 https://github.com/google/kasan/wiki/Found-Bugs
+
+
+## Patches
+
+https://gist.github.com/xairy/ac1fb24d46acdecc0542
+
+https://gist.github.com/xairy/9b05ebddd07e75d8cb92
