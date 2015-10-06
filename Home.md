@@ -17,11 +17,7 @@ KernelAddressSanitizer:
 
 ## Details
 
-Pre-alpha repository: https://github.com/google/kasan/tree/kasan.
-Clone as
-```
-git clone http://github.com/google/kasan -b kasan
-```
+Repository: https://github.com/google/kasan/tree/kasan
 
 More extensive documentation: https://github.com/google/kasan/blob/kasan/Documentation/kasan.txt
 
@@ -40,15 +36,15 @@ $ cat report
 ...
 ```
 ```
-$ cat report | ./kasan_symbolize.py path/to/kernel/
+$ cat report | ./kasan_symbolize.py --linux=path/to/kernel/ --strip=path/to/kernel/
 ...
- [<ffffffff8110424c>] call_usermodehelper_freeinfo+0x2c/0x30 ./kernel/kmod.c:265
- [<ffffffff811049d5>] call_usermodehelper_exec+0xa5/0x1c0 ./kernel/kmod.c:612
- [<ffffffff811052b0>] call_usermodehelper+0x40/0x60 ./kernel/kmod.c:642
- [<ffffffff8146c15e>] kobject_uevent_env+0x5ee/0x620 ./lib/kobject_uevent.c:311
- [<ffffffff8146c19b>] kobject_uevent+0xb/0x10 ./lib/kobject_uevent.c:333
- [<     inlined    >] net_rx_queue_update_kobjects+0xaf/0x150 rx_queue_add_kobject ./net/core/net-sysfs.c:771
- [<ffffffff8173bd7f>] net_rx_queue_update_kobjects+0xaf/0x150 ./net/core/net-sysfs.c:786
+ [<ffffffff8110424c>] call_usermodehelper_freeinfo+0x2c/0x30 kernel/kmod.c:265
+ [<ffffffff811049d5>] call_usermodehelper_exec+0xa5/0x1c0 kernel/kmod.c:612
+ [<ffffffff811052b0>] call_usermodehelper+0x40/0x60 kernel/kmod.c:642
+ [<ffffffff8146c15e>] kobject_uevent_env+0x5ee/0x620 lib/kobject_uevent.c:311
+ [<ffffffff8146c19b>] kobject_uevent+0xb/0x10 lib/kobject_uevent.c:333
+ [<     inlined    >] net_rx_queue_update_kobjects+0xaf/0x150 rx_queue_add_kobject net/core/net-sysfs.c:771
+ [<ffffffff8173bd7f>] net_rx_queue_update_kobjects+0xaf/0x150 net/core/net-sysfs.c:786
 ...
 ```
 
