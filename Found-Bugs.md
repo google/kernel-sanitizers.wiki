@@ -40,6 +40,7 @@ Out-of-bounds in crc16 (ext4_group_desc_csum) | [lkml.org](https://lkml.org/lkml
 User-memory-access in ext4_orphan_del | TODO | TODO
 out of bounds on stack in csum_partial_copy_fromiovecend | [spinics.net](http://www.spinics.net/lists/netdev/msg343998.html) | Not confirmed
 NULL ptr deref in handle_mm_fault | [spinics.net](http://www.spinics.net/lists/linux-mm/msg94663.html) | Not confirmed
+use-after-free in shrink_page_list | [lkml.org](https://lkml.org/lkml/2015/10/7/539) | TODO
 
 ### More bugs found by external users
 
