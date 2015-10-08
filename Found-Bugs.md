@@ -37,7 +37,7 @@ use-after-free in mlxsw_sx_port_xmit | [ozlabs.org](https://patchwork.ozlabs.org
 use after free in page_cache_async_readahead | [lkml.org](http://article.gmane.org/gmane.linux.kernel/2030866) [spinics.net](http://www.spinics.net/lists/linux-mm/msg94012.html) | Fixed
 Use-after-free in kobject_put (scsi_host_dev_release) | [lkml.org](https://lkml.org/lkml/2015/9/11/228) | No response
 Out-of-bounds in crc16 (ext4_group_desc_csum) | [lkml.org](https://lkml.org/lkml/2015/9/11/334) | No response
-User-memory-access in ext4_orphan_del | TODO | TODO
+User-memory-access in ext4_orphan_del | [lkml.org](https://lkml.org/lkml/2015/9/17/359) | No response
 out of bounds on stack in csum_partial_copy_fromiovecend | [spinics.net](http://www.spinics.net/lists/netdev/msg343998.html) | Not confirmed
 NULL ptr deref in handle_mm_fault | [spinics.net](http://www.spinics.net/lists/linux-mm/msg94663.html) | Not confirmed
 use-after-free in shrink_page_list | [lkml.org](https://lkml.org/lkml/2015/10/7/539) | TODO
