@@ -17,9 +17,9 @@ KernelAddressSanitizer:
 
 ## Details
 
-Repository: https://github.com/google/kasan/tree/kasan
+Repository: https://github.com/google/kasan
 
-More extensive documentation: https://github.com/google/kasan/blob/kasan/Documentation/kasan.txt
+More extensive documentation: https://www.kernel.org/doc/Documentation/kasan.txt
 
 ## Reports
 
@@ -49,8 +49,6 @@ $ cat report | ./kasan_symbolize.py --linux=path/to/kernel/ --strip=path/to/kern
 ```
 
 ## Instrumentation
-
-The most recent instructions are available at https://github.com/google/kasan/blob/kasan/Documentation/kasan.txt
 
 KASan uses compile-time instrumentation for checking every memory access,
 therefore you will need a certain version of GCC >= 4.9.2
