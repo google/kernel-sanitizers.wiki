@@ -19,7 +19,7 @@ KernelAddressSanitizer:
 
 Repository: https://github.com/google/kasan
 
-Project mailing list: (kasan-dev@googlegroups.com)[https://groups.google.com/forum/#!forum/kasan-dev], which you can subscribe to either with an google account or by sending an email to kasan-dev+subscribe@googlegroups.com.
+Project mailing list: [kasan-dev@googlegroups.com](https://groups.google.com/forum/#!forum/kasan-dev), which you can subscribe to either with an google account or by sending an email to kasan-dev+subscribe@googlegroups.com.
 
 More extensive documentation: https://www.kernel.org/doc/Documentation/kasan.txt
 
