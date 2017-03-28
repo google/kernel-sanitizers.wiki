@@ -6,7 +6,10 @@ KernelAddressSanitizer (KASAN) is a dynamic memory error detector. It provides
 a fast and comprehensive solution for finding use-after-free and out-of-bounds
 bugs in Linux kernel.
 
-Currently KASAN supports x86_64 architecture and SLUB allocator.
+KASAN is available in the upstream Linux kernel starting from 4.0.
+Can be enabled with CONFIG_KASAN=y.
+
+Kernel documentation: https://www.kernel.org/doc/html/latest/dev-tools/kasan.html
 
 KernelAddressSanitizer:
  * Is based on compiler instrumentation (fast)
@@ -17,11 +20,7 @@ KernelAddressSanitizer:
 
 ## Details
 
-Repository: https://github.com/google/kasan
-
 Project mailing list: [kasan-dev@googlegroups.com](https://groups.google.com/forum/#!forum/kasan-dev), which you can subscribe to either with an google account or by sending an email to kasan-dev+subscribe@googlegroups.com.
-
-More extensive documentation: https://kernel.org/doc/html/latest/dev-tools/kasan.html
 
 ## Reports
 
@@ -50,30 +49,12 @@ $ cat report | ./kasan_symbolize.py --linux=path/to/kernel/ --strip=path/to/kern
 ...
 ```
 
-## Instrumentation
-
-KASan uses compile-time instrumentation for checking every memory access,
-therefore you will need a certain version of GCC >= 4.9.2
-
-To enable KASAN configure kernel with:
-```
-CONFIG_KASAN = y
-```
-and choose between CONFIG_KASAN_OUTLINE and CONFIG_KASAN_INLINE. Outline/inline
-is compiler instrumentation types. The former produces smaller binary the
-latter is 1.1 - 2 times faster. Inline instrumentation requires GCC 5.0 or
-latter.
-
-Currently KASAN works only with the SLUB memory allocator.
-For better bug detection and nicer report, enable CONFIG_STACKTRACE and put
-at least 'slub_debug=U' in the boot cmdline.
-
 ## Trophies
 
 https://github.com/google/kasan/wiki/Found-Bugs
 
 
-## Patches
+## Not upstreamed patches
 
 https://gist.github.com/xairy/ac1fb24d46acdecc0542
 
